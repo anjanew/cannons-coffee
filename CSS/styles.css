@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 
 html {
   box-sizing: border-box;
@@ -11,14 +11,14 @@ html {
 }
 
 :root {
---black: #000000;
---catalina: #06327d;
---bluetiful: #2b70e4;
---vegan: #209d5c;
---sunglow: #ffd034;
---white: #ffffff;
---light-blue: #cadbf8;
---font1: "Montserrat", sans-serif;
+  --black: #000000;
+  --catalina: #06327d;
+  --bluetiful: #2b70e4;
+  --vegan: #209d5c;
+  --sunglow: #ffd034;
+  --white: #ffffff;
+  --light-blue: #cadbf8;
+  --font1: "Montserrat", sans-serif;
 }
 
 body {
@@ -41,23 +41,23 @@ img {
 }
 
 header {
-padding: 1rem;
-border-bottom: 5px solid var(--sunglow);
+  padding: 1rem;
+  border-bottom: 5px solid var(--sunglow);
 }
 
 .logo {
-margin: 0 auto;
-text-align: center;
+  margin: 0 auto;
+  text-align: center;
 }
 
 nav ul {
-display: flex;
-flex-flow: row wrap;
-justify-content: center;
-list-style-type: none;
-gap: 1rem;
-text-transform: uppercase;
-padding: 0;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  list-style-type: none;
+  gap: 1rem;
+  text-transform: uppercase;
+  padding: 0;
 }
 
 nav a {
@@ -65,18 +65,20 @@ nav a {
   color: var(--white);
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-family: var(--font1);
   line-height: 1.1667;
   font-weight: 300;
 }
 
 h1 {
- font-size: 3rem;
- text-transform: uppercase;
- margin: 0; 
- color: var(--white);
- font-weight: normal;
+  font-size: 3rem;
+  text-transform: uppercase;
+  margin: 0;
+  color: var(--white);
+  font-weight: normal;
 }
 
 h2 {
@@ -94,7 +96,7 @@ h3 {
 }
 
 .hero-card img {
- display: block;
+  display: block;
 }
 
 .hero-card .button {
@@ -154,101 +156,112 @@ footer {
   border-top: 5px solid var(--sunglow);
   padding-top: 0.5rem;
   padding-bottom: 0.5rem;
-
 }
 
 footer p {
   margin: 0;
 }
 
+#form {
+  background-color: var(--white);
+  text-align: center;
+  padding: 2rem;
+}
+
+.thank-you-message {
+  color: var(--white);
+  padding: 2rem;
+  text-align: center;
+}
+
 /* START OF MEDIA QUERIES */
 @media (min-width: 650px) {
-header {
-  justify-content: center;
-}  
+  header {
+    justify-content: center;
+  }
 
-.logo {
+  .logo {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 1rem;
-}
+  }
 
-.hero-card  {
-  display: flex;
-  align-items: center;
-  padding: 0;
-}
+  .hero-card {
+    display: flex;
+    align-items: center;
+    padding: 0;
+  }
 
-.hero-card img { 
-height: 500px;
-}
+  .hero-card img {
+    height: 500px;
+  }
 
-.hero-text {
-  padding: 1rem;
-  width: 50%;
-}
+  .hero-text {
+    padding: 1rem;
+    width: 50%;
+  }
 
-.coffee-cards {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
+  .coffee-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
 
-.card {
-  width: calc((100% - 2rem) / 2);
-}
+  .card {
+    width: calc((100% - 2rem) / 2);
+  }
 
-.latte-card {
-  display: flex;
-  align-items: center;
-  padding: 0;
-  margin: 0;
-}
+  .latte-card {
+    display: flex;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+  }
 
-.latte-card img { 
-margin-top: 2rem;
-margin-bottom: 2rem;
-padding: 0;
-width: 50%;
-}
+  .latte-card img {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    padding: 0;
+    width: 50%;
+  }
 
-.latte-text {
-  padding: 1rem;
-  width: 50%;
-  margin-left: 1rem;
-}
+  .latte-text {
+    padding: 1rem;
+    width: 50%;
+    margin-left: 1rem;
+  }
 }
 
 @media (min-width: 1000px) {
- header {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
- }
+  header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
 
- .logo {
-  margin: 0;
-  justify-content: flex-start;
- }
+  .logo {
+    margin: 0;
+    justify-content: flex-start;
+  }
 
- nav ul {
-  margin: 0;
- }
+  nav ul {
+    margin: 0;
+  }
 
- .hero-card {
-  margin: 0;
-  padding: 0;
- }
+  .hero-card {
+    margin: 0;
+    padding: 0;
+  }
 
-.card {
-  width: calc((100% - 4rem) / 4);
-}
+  .card {
+    width: calc((100% - 4rem) / 4);
+  }
 
-.latte-card img { 
-padding: 0;
-width: 50%;
-margin-top: 0;
-margin-bottom: 0;
-}
+  .latte-card img {
+    padding: 0;
+    width: 50%;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
 }
